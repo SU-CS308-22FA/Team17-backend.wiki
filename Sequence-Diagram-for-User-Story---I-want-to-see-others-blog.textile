@@ -1,0 +1,3 @@
+<img width="904" alt="image" src="https://user-images.githubusercontent.com/75313971/203621277-05bf0711-6f01-4873-a70c-629c075cbade.png">
+
+Sequence Diagram for User Story Blog List
