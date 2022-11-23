@@ -1,3 +1,0 @@
-![diagram drawio](https://user-images.githubusercontent.com/94870888/203617109-3cc166ae-15e1-4da2-8c81-3566f579048b.png)
-
-Sequence diagram for Leaderboard page user story.
